@@ -2,4 +2,7 @@
 
 This is CPUPower, a simple gnome-shell extension to manage the intel_pstate driver.
 
-See <installation> for hints on how to install this extension, as I need to integrate some external tools.
+See [[Features]] for a complete list of existing and planned features
+
+
+See [[Installation]] first as this extension needs some external tools (which are provided in the repo)
