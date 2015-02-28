@@ -14,4 +14,5 @@ This extension consists of 3 parts:
 * The actual gnome-shell extension
 
 For further details on the [[cpufreqctl]] see the corresponding Article
+
 The policykit interaction and integration is described in [[Permissions]]
