@@ -7,7 +7,7 @@ cpufreqctl is my script to interact with the intel_pstate driver, it is currentl
 * get the state of the turbo boost
 * enable/disable turbo boost
 
-## usage
+## Usage
 
 | What | How |
 | ---- | ---- |
@@ -19,13 +19,13 @@ cpufreqctl is my script to interact with the intel_pstate driver, it is currentl
 | enable turbo boost    | `cpufreqctl turbo 1` |
 | disable turbo boost   | `cpufreqctl turbo 0` |
 
-## installation
+## Installation
 
 * just download the bash script from [here](https://raw.githubusercontent.com/martin31821/cpupower/master/externals/cpufreqctl)
 * put it anywhere in your PATH (you can also put this to ~/.local/bin, so you don't bother other users of the system)
 * test this by entering any command from above.
 
-## troubleshooting
+## Troubleshooting
 
 * I can not set any frequencies at all
   * Make sure you execute cpufreqctl as root
