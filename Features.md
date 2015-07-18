@@ -7,8 +7,8 @@
 * View your current CPU Frequency live.
 * Localization
 * Profiles to allow fast switching
+* Settings to create new profiles
 
 ### Planned features
 * Improvements on startup (i.E. set the last used frequency)
-* Settings to create new profiles
 * Allow to set which Frequency is displayed
