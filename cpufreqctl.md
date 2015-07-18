@@ -21,7 +21,9 @@ cpufreqctl is my script to interact with the intel_pstate driver, it is currentl
 
 ## Installation
 
-* just download the bash script from [here](https://raw.githubusercontent.com/martin31821/cpupower/master/externals/cpufreqctl)
+# Warning: Just do this, if you plan to use the script standalone!
+
+* just download the bash script from [here](https://raw.githubusercontent.com/martin31821/cpupower/master/cpufreqctl)
 * put it anywhere in your PATH (you can also put this to ~/.local/bin, so you don't bother other users of the system)
 * test this by entering any command from above.
 
