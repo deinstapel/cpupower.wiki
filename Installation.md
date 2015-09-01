@@ -5,8 +5,7 @@ After the first launch, it will show a file with more instructions to you.
 
 In case you missed this file or it was not displayed, here are the instructions again:
 `
-Please copy the file ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/mko.cpupower.policy to /usr/share/polkit-1/actions
+Please copy the file `~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/mko.cpupower.policy` to `/usr/share/polkit-1/actions`
 
 To do so, you can use the following command:
-sudo cp ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/mko.cpupower.policy /usr/share/polkit-1/actions/
-`
+`sudo cp ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/mko.cpupower.policy /usr/share/polkit-1/actions/`
