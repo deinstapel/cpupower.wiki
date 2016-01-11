@@ -14,4 +14,4 @@ Also change ownership of cpufreqctl tool:
 `sudo chown root:root ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl 
 sudo chmod 0555 ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl`
 
-After you did thig, restart gnome-shell
+After you did this, restart gnome-shell
