@@ -9,3 +9,9 @@ Please copy the file `~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/m
 
 To do so, you can use the following command:
 `sudo cp ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/mko.cpupower.policy /usr/share/polkit-1/actions/`
+
+Also change ownership of cpufreqctl tool:
+`sudo chown root:root ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl 
+sudo chmod 0555 ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl`
+
+After you did thig, restart gnome-shell
