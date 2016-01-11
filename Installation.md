@@ -14,4 +14,6 @@ Also change ownership of cpufreqctl tool:
 `sudo chown root:root ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl 
 sudo chmod 0555 ~/.local/share/gnome-shell/extensions/cpupower@mko-sl.de/cpufreqctl`
 
-After you did this, restart gnome-shell
+After you did this, restart gnome-shell:
+
+`dbus-send --type=method_call --print-reply --dest=org.gnome.Shell /org/gnome/Shell org.gnome.Shell.Eval string:'global.reexec_self()'`
